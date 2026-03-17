@@ -1,4 +1,4 @@
-import { Button } from '@toss/tds-mobile';
+import type React from 'react';
 
 const fixedCTAStyle: React.CSSProperties = {
   position: 'fixed',
@@ -124,9 +124,16 @@ export default function Intro({ onStart }: IntroProps) {
       </div>
 
       <div style={fixedCTAStyle}>
-        <Button display="block" size="xlarge" color="primary" onClick={onStart}>
+        <button
+          onClick={onStart}
+          style={{
+            width: '100%', padding: '17px 0', fontSize: 17, fontWeight: 700,
+            color: '#fff', background: '#3182F6', border: 'none', borderRadius: 12,
+            cursor: 'pointer',
+          }}
+        >
           시작하기
-        </Button>
+        </button>
       </div>
     </div>
   );
